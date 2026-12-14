@@ -1,0 +1,94 @@
+# ==================================================
+# Python virtual environments
+# ==================================================
+.venv/
+venv/
+ENV/
+
+# ==================================================
+# Python bytecode and caches
+# ==================================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==================================================
+# Python test and analysis tools
+# ==================================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ==================================================
+# Python build artifacts
+# ==================================================
+build/
+dist/
+*.egg-info/
+
+# ==================================================
+# IDE and editor settings
+# ==================================================
+.idea/
+.vscode/
+
+# ==================================================
+# Environment variables and local secrets
+# ==================================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ==================================================
+# Logs
+# ==================================================
+*.log
+*.log.*
+logs/
+
+# ==================================================
+# Runtime conversation data
+# ==================================================
+.sessions/
+sessions/
+
+# ==================================================
+# Temporary files
+# ==================================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ==================================================
+# Operating system files
+# ==================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================================================
+# Local scratch directory
+# ==================================================
+/scratch/
+
+# Personal Pydantic experiments
+/week2_demo/
+
+# Personal HTTP experiments
+/week3/asyncio_learn.py
+/week3/async_httpx.py
+/week3/demo_weather.py
+/week3/httpx_quickstart.py
+
+# Personal LLM experiments
+/week4/api_call.py
+/week4/chat.py
+/week4/demo_llm_client.py
+/week4/extract_preferences.py
+/week4/json_load.py
